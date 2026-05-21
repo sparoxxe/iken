@@ -1,0 +1,174 @@
+body{
+    margin:0;
+    background:#1F282F;
+    color:white;
+    font-family:Arial, sans-serif;
+    min-height: 1500px;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    height:90px;
+    background:#1a2229;
+    font-family:fantasy;
+}
+
+header nav{
+    display:flex;
+    gap:30px;
+}
+
+header a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+header a:hover{
+    color:#99AABB;
+}
+
+header input{
+    width:150px;
+    height:35px;
+    border:none;
+    border-radius:20px;
+    padding-left:15px;
+    outline:none;
+}
+
+
+footer{
+    position: absolute;
+    top: 1500px;
+    background:#2c3440;
+    margin-top:80px;
+    padding:30px;
+    left: 0%;
+    width: 100%;
+}
+
+a#avis{
+    position: relative;
+    height: 150px;
+    top: -100px;
+    text-align: left;
+    left: 80px;
+    width: 200px;
+}
+
+.filsavis input#image{
+    width: 34px;
+    height: 35px;
+    border: none;
+    border-radius: 20px;
+    left: -43px;
+    outline: none;
+    position: relative;
+    bottom: 91px;
+}
+
+input#loupe{
+    position: relative;
+    top: 37px;
+    width: 25px;
+    height: 21px;
+    right: 36px
+
+}
+
+.reseaux{
+    display:flex;
+    gap:20px;
+    color:#99AABB;
+    font-family:fantasy;
+}
+
+.reseaux p:hover{
+    color:#4f5b75;
+}
+
+#copyright{
+    margin-top:20px;
+    color:#99AABB;
+    font-size:0.9rem;
+}
+
+h1{
+    text-align: center;
+}
+
+.info .name h1{
+    text-align: center;
+
+}
+
+.info{
+    position: absolute;
+    left: 50%;
+    top: 280px;
+}
+
+a.pfp img{
+    width: 150px;
+    
+}
+
+.filsavis{
+    
+    width: 300px;
+    height:200px;
+    border-style: dashed;
+    border-radius: 10%;
+}
+
+.avisbox{
+    position: absolute;
+    left: 4%;
+    gap: 100px;
+    display: flex;
+    top: 650px;
+    flex-wrap: wrap;
+    max-width: 3000px;
+}
+
+hr{
+    position: absolute;
+    width: 1600px;
+    left: -800px;
+}
+.filsavis img{
+    border-radius: 30%;
+}
+
+h3{
+    position: relative;
+    text-align: center;
+    top: -100px;
+}
+
+p#avis{
+    position: relative;
+    height: 150px;
+    top: -100px;
+    text-align:left;
+    left: 80px;
+    width: 200px;
+}
+
+button{
+    background: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 15%;
+    width: 130px;
+    height: 60px;
+    font-family: fantasy;
+    
+}

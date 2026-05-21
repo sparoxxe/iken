@@ -1,0 +1,175 @@
+/* BODY */
+
+body{
+    margin:0;
+    background:#1F282F;
+    color:white;
+    font-family:Arial, sans-serif;
+    min-height: 100%;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    height:90px;
+    background:#1a2229;
+    font-family:fantasy;
+}
+input#loupe{
+    position: relative;
+    top: 7px;
+    width: 25px;
+    height: 21px;
+    right: 51px
+
+}
+
+p#alert{
+    color: red;
+}
+header nav{
+    display:flex;
+    gap:30px;
+}
+
+header a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+header a:hover{
+    color:#99AABB;
+}
+
+header input{
+    width:150px;
+    height:35px;
+    border:none;
+    border-radius:20px;
+    padding-left:15px;
+    outline:none;
+}
+
+/* HERO */
+
+#hero{
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+
+textarea{
+    position: relative;
+    border-radius: 10px;
+    width: 472px;
+    height: 68px;
+    top: 307px;
+    right: 50px;
+}
+main .upload{
+    position: relative;
+    width: 100px;
+    left: 550px;
+    border-width: 2px;
+    border-style: dashed;
+    border-radius: 10px;
+    border-color: #4f5b75;
+    height: 100px;
+    right: 100px;
+    top: 300px;
+}
+
+main .container{
+    border: #99AABB;
+    border-style: solid;
+    display: flex;
+    height: 560px;
+    border-radius: 5%;
+    width: 700px;
+    position: relative;
+    left: 25%;
+}
+
+main .upload input#enter{
+    cursor: pointer;
+}
+#submit{
+    position: relative;
+    cursor: pointer;
+    width: 160px;
+    border-radius: 10px;
+    height: 41px;
+    top: 505px;
+    right: 506px;
+}
+
+#submit:hover{
+    background-color: green;
+}
+
+main .container input{
+    /* position: relative; */
+    border-radius: 15px;
+    right: 40px;
+    text-align: center;
+}
+
+main .container p{
+    text-align: center;
+    font-family: fantasy;
+}
+
+svg.glyph{
+    position: relative;
+    left: 25px;
+    color: white;
+    top: -13px;
+}
+
+
+footer{
+    background:#2c3440;
+    margin-top:80px;
+    padding:30px;
+}
+
+.reseaux{
+    display:flex;
+    gap:20px;
+    color:#99AABB;
+    font-family:fantasy;
+}
+
+.reseaux p:hover{
+    color:#4f5b75;
+}
+
+#copyright{
+    margin-top:20px;
+    color:#99AABB;
+    font-size:0.9rem;
+}
+
+h2{
+    text-align: center;
+}
+
+.Acteurs{
+    
+    display: flex;
+    position: relative;
+    right: 222px;
+    top: 55px;
+    height: 21px;
+    flex-direction: column;
+    gap: 23px;
+
+}
